@@ -2,7 +2,7 @@
 <html lang="ko">
 <body>
   <h1 id="count">0</h1>
-  <p id="goal">목표: 10 달성하기</p>
+  <p id="goal">목표: 50 달성하기</p>
   <button onclick="num++; updateCounter();"> +1 올리기 </button>
   <button onclick="num += 10; updateCounter();"> +10 올리기 </button>
   <button onclick="if (num > 0) num--; updateCounter();"> -1 내리기 </button>
@@ -16,10 +16,10 @@
       const goal = document.getElementById('goal');
 
       if (num >= 10) {
-        goal.innerText = '🎉 목표 달성! (10 이상)';
-        goal.style.color = 'gold';
+        goal.innerText = '🎉 목표 달성! (50 이상)';
+        goal.style.color = 'red';
       } else {
-        goal.innerText = '목표: 10 달성하기';
+        goal.innerText = '목표: 50 달성하기';
         goal.style.color = 'inherit';
       }
     }
