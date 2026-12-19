@@ -1,12 +1,14 @@
 <!DOCTYPE html>
 <html lang="ko">
 <body>
-  <h1 id="count">100</h1>
+  <h1 id="count">0</h1>
   <button onclick="num++; document.getElementById('count').innerText = num;">+1 올리기</button>
-  <button onclick="num = 100; document.getElementById('count').innerText = num;">초기화</button>
+  <button onclick="num += 10; document.getElementById('count').innerText = num;">+10 올리기</button>
+  <button onclick="num--; document.getElementById('count').innerText = num;">-1 내리기</button>
+  <button onclick="num = 0; document.getElementById('count').innerText = num;">초기화</button>
 
   <script>
-    let num = 100;
+    let num = 0;
   </script>
 </body>
 </html>
